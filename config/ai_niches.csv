@@ -1,0 +1,81 @@
+Category,Subcategory
+Artificial Intelligence,Deep Learning
+Artificial Intelligence,Computer Vision
+Artificial Intelligence,Natural Language Processing
+Artificial Intelligence,Reinforcement Learning
+Machine Learning,Supervised Learning
+Machine Learning,Unsupervised Learning
+Machine Learning,Self-Supervised Learning
+Machine Learning,AutoML
+AI Agents,Multi-Agent Systems
+AI Agents,Autonomous Agents
+AI Agents,Conversational Agents
+AI Agents,Collaborative AI
+AI Workflows,LLM Pipelines
+AI Workflows,Prompt Engineering
+AI Workflows,Model Evaluation
+AI Workflows,AI Deployment
+AI Automation,Business Process Automation
+AI Automation,DevOps Automation
+AI Automation,Code Generation
+AI Automation,AI Testing
+Generative AI,Text Generation
+Generative AI,Image Generation
+Generative AI,Music Generation
+Generative AI,Video Synthesis
+Data Science,Data Cleaning
+Data Science,Feature Engineering
+Data Science,Predictive Analytics
+Data Science,Statistical Modeling
+Robotics,Humanoid Robots
+Robotics,Swarm Robotics
+Robotics,Robot Perception
+Robotics,Control Systems
+Edge AI,TinyML
+Edge AI,IoT Intelligence
+Edge AI,Real-time Processing
+Edge AI,Embedded AI
+Neuroscience-Inspired AI,Neural Decoding
+Neuroscience-Inspired AI,Cognitive Modeling
+Neuroscience-Inspired AI,Neuro-Symbolic AI
+Neuroscience-Inspired AI,Brain-Computer Interfaces
+Healthcare AI,Medical Imaging
+Healthcare AI,Drug Discovery
+Healthcare AI,Predictive Diagnosis
+Healthcare AI,Wearable Health Analytics
+Finance AI,Fraud Detection
+Finance AI,Algorithmic Trading
+Finance AI,Risk Analysis
+Finance AI,Credit Scoring
+Education Tech,Adaptive Learning
+Education Tech,AI Tutors
+Education Tech,Skill Assessment
+Education Tech,Personalized Learning
+Creative AI,AI Art
+Creative AI,AI Music
+Creative AI,Story Generation
+Creative AI,Design Assistance
+Ethical AI,Bias Detection
+Ethical AI,Fairness Algorithms
+Ethical AI,Explainable AI
+Ethical AI,Privacy-Preserving AI
+Quantum Computing,Quantum ML
+Quantum Computing,Quantum Algorithms
+Quantum Computing,Quantum Cryptography
+Quantum Computing,Quantum Simulation
+Cybersecurity,Threat Detection
+Cybersecurity,Anomaly Detection
+Cybersecurity,AI in Security
+Cybersecurity,Network Defense
+Voice & Speech Tech,Speech Recognition
+Voice & Speech Tech,Voice Synthesis
+Voice & Speech Tech,Speaker Identification
+Voice & Speech Tech,Audio Emotion Detection
+Augmented & Virtual Reality,AR Interfaces
+Augmented & Virtual Reality,VR Training
+Augmented & Virtual Reality,3D Scene Generation
+Augmented & Virtual Reality,Haptic Feedback
+AI Infrastructure,GPU Optimization
+AI Infrastructure,Model Compression
+AI Infrastructure,Distributed Training
+AI Infrastructure,Inference Acceleration

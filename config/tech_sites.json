@@ -1,0 +1,400 @@
+{
+  "tech_sites": [
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com"
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com"
+    },
+    {
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com"
+    },
+    {
+      "name": "Designer News",
+      "url": "https://www.designernews.co"
+    },
+    {
+      "name": "Futurism",
+      "url": "https://futurism.com"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com"
+    },
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com"
+    },
+    {
+      "name": "Gizmodo",
+      "url": "https://gizmodo.com"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com"
+    },
+    {
+      "name": "VentureBeat",
+      "url": "https://venturebeat.com"
+    },
+    {
+      "name": "Mashable",
+      "url": "https://mashable.com"
+    },
+    {
+      "name": "Fast Company",
+      "url": "https://www.fastcompany.com"
+    },
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org"
+    },
+    {
+      "name": "Slashdot",
+      "url": "https://slashdot.org"
+    },
+    {
+      "name": "Reddit - r/technology",
+      "url": "https://www.reddit.com/r/technology"
+    },
+    {
+      "name": "Reddit - r/programming",
+      "url": "https://www.reddit.com/r/programming"
+    },
+    {
+      "name": "Reddit - r/startups",
+      "url": "https://www.reddit.com/r/startups"
+    },
+    {
+      "name": "Reddit - r/SideProject",
+      "url": "https://www.reddit.com/r/SideProject"
+    },
+    {
+      "name": "Reddit - r/InternetIsBeautiful",
+      "url": "https://www.reddit.com/r/InternetIsBeautiful"
+    },
+    {
+      "name": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog"
+    },
+    {
+      "name": "Dev.to",
+      "url": "https://dev.to"
+    },
+    {
+      "name": "Lobsters",
+      "url": "https://lobste.rs"
+    },
+    {
+      "name": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com"
+    },
+    {
+      "name": "A List Apart",
+      "url": "https://alistapart.com"
+    },
+    {
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com"
+    },
+    {
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops"
+    },
+    {
+      "name": "SitePoint",
+      "url": "https://www.sitepoint.com"
+    },
+    {
+      "name": "DZone",
+      "url": "https://dzone.com"
+    },
+    {
+      "name": "InfoQ",
+      "url": "https://www.infoq.com"
+    },
+    {
+      "name": "Hacker Noon",
+      "url": "https://hackernoon.com"
+    },
+    {
+      "name": "freeCodeCamp News",
+      "url": "https://www.freecodecamp.org/news"
+    },
+    {
+      "name": "Better Programming",
+      "url": "https://betterprogramming.pub"
+    },
+    {
+      "name": "The Startup",
+      "url": "https://medium.com/swlh"
+    },
+    {
+      "name": "Towards Data Science",
+      "url": "https://towardsdatascience.com"
+    },
+    {
+      "name": "KDnuggets",
+      "url": "https://www.kdnuggets.com"
+    },
+    {
+      "name": "Papers With Code",
+      "url": "https://paperswithcode.com"
+    },
+    {
+      "name": "ArXiv",
+      "url": "https://arxiv.org"
+    },
+    {
+      "name": "Science Daily",
+      "url": "https://www.sciencedaily.com"
+    },
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org"
+    },
+    {
+      "name": "New Scientist",
+      "url": "https://www.newscientist.com"
+    },
+    {
+      "name": "Popular Science",
+      "url": "https://www.popsci.com"
+    },
+    {
+      "name": "Popular Mechanics",
+      "url": "https://www.popularmechanics.com"
+    },
+    {
+      "name": "Make Magazine",
+      "url": "https://makezine.com"
+    },
+    {
+      "name": "Instructables",
+      "url": "https://www.instructables.com"
+    },
+    {
+      "name": "Hackster.io",
+      "url": "https://www.hackster.io"
+    },
+    {
+      "name": "Arduino Blog",
+      "url": "https://blog.arduino.cc"
+    },
+    {
+      "name": "Raspberry Pi Blog",
+      "url": "https://www.raspberrypi.com/news"
+    },
+    {
+      "name": "Adafruit Blog",
+      "url": "https://blog.adafruit.com"
+    },
+    {
+      "name": "SparkFun News",
+      "url": "https://www.sparkfun.com/news"
+    },
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com"
+    },
+    {
+      "name": "AnandTech",
+      "url": "https://www.anandtech.com"
+    },
+    {
+      "name": "TechSpot",
+      "url": "https://www.techspot.com"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com"
+    },
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com"
+    },
+    {
+      "name": "XDA Developers",
+      "url": "https://www.xda-developers.com"
+    },
+    {
+      "name": "The Information",
+      "url": "https://www.theinformation.com"
+    },
+    {
+      "name": "Protocol",
+      "url": "https://www.protocol.com"
+    },
+    {
+      "name": "Axios",
+      "url": "https://www.axios.com/technology"
+    },
+    {
+      "name": "The Register",
+      "url": "https://www.theregister.com"
+    },
+    {
+      "name": "ZDNet",
+      "url": "https://www.zdnet.com"
+    },
+    {
+      "name": "CNET",
+      "url": "https://www.cnet.com"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com"
+    },
+    {
+      "name": "PCMag",
+      "url": "https://www.pcmag.com"
+    },
+    {
+      "name": "Lifehacker",
+      "url": "https://lifehacker.com"
+    },
+    {
+      "name": "How-To Geek",
+      "url": "https://www.howtogeek.com"
+    },
+    {
+      "name": "Bleeping Computer",
+      "url": "https://www.bleepingcomputer.com"
+    },
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com"
+    },
+    {
+      "name": "Tech in Asia",
+      "url": "https://www.techinasia.com"
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com"
+    },
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com"
+    },
+    {
+      "name": "BetaList",
+      "url": "https://betalist.com"
+    },
+    {
+      "name": "Launching Next",
+      "url": "https://www.launchingnext.com"
+    },
+    {
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net"
+    },
+    {
+      "name": "Awesome Lists",
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    {
+      "name": "GitHub Explore",
+      "url": "https://github.com/explore"
+    },
+    {
+      "name": "GitLab Blog",
+      "url": "https://about.gitlab.com/blog"
+    },
+    {
+      "name": "Bitbucket Blog",
+      "url": "https://bitbucket.org/blog"
+    },
+    {
+      "name": "Docker Blog",
+      "url": "https://www.docker.com/blog"
+    },
+    {
+      "name": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog"
+    },
+    {
+      "name": "AWS News",
+      "url": "https://aws.amazon.com/blogs/aws"
+    },
+    {
+      "name": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog"
+    },
+    {
+      "name": "Microsoft Dev Blogs",
+      "url": "https://devblogs.microsoft.com"
+    },
+    {
+      "name": "Meta Engineering",
+      "url": "https://engineering.fb.com"
+    },
+    {
+      "name": "Netflix Tech Blog",
+      "url": "https://netflixtechblog.com"
+    },
+    {
+      "name": "Uber Engineering",
+      "url": "https://eng.uber.com"
+    },
+    {
+      "name": "Airbnb Tech",
+      "url": "https://medium.com/airbnb-engineering"
+    },
+    {
+      "name": "Spotify Engineering",
+      "url": "https://engineering.atspotify.com"
+    },
+    {
+      "name": "Slack Engineering",
+      "url": "https://slack.engineering"
+    },
+    {
+      "name": "GitHub Blog",
+      "url": "https://github.blog"
+    },
+    {
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog"
+    },
+    {
+      "name": "DeepMind Blog",
+      "url": "https://deepmind.com/blog"
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog"
+    }
+  ]
+}
